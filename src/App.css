@@ -1,0 +1,17 @@
+#root {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.delete-all {
+  padding: 10px;
+  font-size: 16px;
+}
+.delete-all:hover {
+  cursor: pointer;
+}
